@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: #0d0d1a; color: #fff; @apply font-sans antialiased; }
+button:focus-visible { outline: 3px solid #67e8f9; outline-offset: 3px; }
+.art { image-rendering: pixelated; }
+.paper { background: #e8e0d0 linear-gradient(#0000000f 1px, transparent 1px) 0 0/16px 16px; color: #2f2f35; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
